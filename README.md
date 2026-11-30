@@ -54,4 +54,5 @@ Algoritma
 41.	Tampilkan pesan penutup.
 42.	Selesai.
 
+<img width="1839" height="2112" alt="image" src="https://github.com/user-attachments/assets/595fe32b-5252-4f95-9a90-1871c0d5c1b4" />
 
